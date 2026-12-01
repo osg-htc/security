@@ -1,5 +1,6 @@
 | Date        | Title                                                 | Contents/Link       |   Risk        |
 |-------------|-------------------------------------------------------|---------------------|---------------|
+| 2026-11-30 | HIGH Pre-authentication vulnerability in Linux NFS servers (CVE-2026-99362)  | [OSG-SEC-2026-11-30](./vulns/OSG-SEC-2026-11-30.md) |     |
 | 2026-11-18 | Critical Java4Shell Remote Code Execution Vulnerability (CVE-2026-114938)  | [OSG-SEC-2026-11-18](./vulns/OSG-SEC-2026-11-18.md) |     |
 | 2026-11-17 | Critical Linux Kernel Local Privilege Escalation Vulnerability in assoc_array  | [OSG-SEC-2026-11-17](./vulns/OSG-SEC-2026-11-17.md) |     |
 | 2026-11-06 | CRITICAL- Puppet Server vulnerabilities- CVE-2026-115731 and CVE-2026-115732  | [OSG-SEC-2026-11-06](./vulns/OSG-SEC-2026-11-06.md) |     |
