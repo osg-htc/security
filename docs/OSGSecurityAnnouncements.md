@@ -1,5 +1,6 @@
 | Date        | Title                                                 | Contents/Link       |   Risk        |
 |-------------|-------------------------------------------------------|---------------------|---------------|
+| 2026-12-10 | IMPORTANT glibc privilege escalation vulnerability (CVE-2026-136270)  | [OSG-SEC-2026-12-10](./vulns/OSG-SEC-2026-12-10.md) |     |
 | 2026-12-09 | IMPORTANT Linux TCP Port Hijacking vulnerability (CVE-2026-143532)  | [OSG-SEC-2026-12-09](./vulns/OSG-SEC-2026-12-09.md) |     |
 | 2026-12-04 | CRITICAL Linux kernel IPv6 firewall bypass vulnerability (CVE-2026-139281)  | [OSG-SEC-2026-12-04](./vulns/OSG-SEC-2026-12-04.md) |     |
 | 2026-11-30 | HIGH Pre-authentication vulnerability in Linux NFS servers (CVE-2026-99362)  | [OSG-SEC-2026-11-30](./vulns/OSG-SEC-2026-11-30.md) |     |
