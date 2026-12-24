@@ -2,6 +2,7 @@
 |-------------|-------------------------------------------------------|---------------------|---------------|
 | 2026-12-16 | IMPORTANT Linux Kernel Local Privilege Escalation Vulnerability- Dirty Wrap (CVE-2026-145930)  | [OSG-SEC-2026-12-16b](./vulns/OSG-SEC-2026-12-16b.md) |     |
 | 2026-12-16 | IMPORTANT Local Privilege Escalation Vulnerabilities in Setuid Apptainer  | [OSG-SEC-2026-12-16](./vulns/OSG-SEC-2026-12-16.md) |     |
+| 2026-12-11 | IMPORTANT Use-After-Rebirth: Linux TCP/IP Vulnerabilities (CVE-2026-143204, CVE-2026-143466)  | [OSG-SEC-2026-12-11](./vulns/OSG-SEC-2026-12-11.md) |     |
 | 2026-12-10 | IMPORTANT glibc privilege escalation vulnerability (CVE-2026-136270)  | [OSG-SEC-2026-12-10](./vulns/OSG-SEC-2026-12-10.md) |     |
 | 2026-12-09 | IMPORTANT Linux TCP Port Hijacking vulnerability (CVE-2026-143532)  | [OSG-SEC-2026-12-09](./vulns/OSG-SEC-2026-12-09.md) |     |
 | 2026-12-04 | CRITICAL Linux kernel IPv6 firewall bypass vulnerability (CVE-2026-139281)  | [OSG-SEC-2026-12-04](./vulns/OSG-SEC-2026-12-04.md) |     |
