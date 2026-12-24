@@ -14,6 +14,7 @@ nav:
 - Announcement Details:
     - OSG-SEC-2026-12-16b IMPORTANT Linux Kernel Local Privilege Escalation Vulnerability- Dirty Wrap (CVE-2026-145930) : './vulns/OSG-SEC-2026-12-16b.md'
     - OSG-SEC-2026-12-16 IMPORTANT Local Privilege Escalation Vulnerabilities in Setuid Apptainer : './vulns/OSG-SEC-2026-12-16.md'
+    - OSG-SEC-2026-12-11 IMPORTANT Use-After-Rebirth Linux TCP/IP Vulnerabilities (CVE-2026-143204 CVE-2026-143466) : './vulns/OSG-SEC-2026-12-11.md'
     - OSG-SEC-2026-12-10 IMPORTANT glibc privilege escalation vulnerability (CVE-2026-136270) : './vulns/OSG-SEC-2026-12-10.md'
     - OSG-SEC-2026-12-09 IMPORTANT Linux TCP Port Hijacking vulnerability (CVE-2026-143532) : './vulns/OSG-SEC-2026-12-09.md'
     - OSG-SEC-2026-12-04 CRITICAL Linux kernel IPv6 firewall bypass vulnerability (CVE-2026-139281) : './vulns/OSG-SEC-2026-12-04.md'
